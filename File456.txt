@@ -1,2 +1,6 @@
 Hello. This is a remote edit.
+
 Remote edit 2.
+
+This is a local edit.
+
